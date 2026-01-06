@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSS Styling</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #acb6e5);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            width: 300px;
+            padding: 30px;
+            background: linear-gradient(to bottom right, #ffffff, #e6e6e6);
+            border-radius: 20px;
+
+            
+            border: 10px solid transparent;
+            border-image: linear-gradient(to right, #ff512f, #dd2476);
+            border-image-slice: 1;
+
+            
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h2>Styled Box</h2>
+        <p>
+            This box uses rounded corners, border images,
+            gradients, and shadows.
+        </p>
+    </div>
+
+</body>
+</html>
